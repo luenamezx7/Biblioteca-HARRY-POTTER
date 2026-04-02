@@ -1,0 +1,22 @@
+:root {
+  --bg: #0f172a;         /* fundo escuro mágico */
+  --surface: #1e293b;    /* cards */
+  --primary: #7f1d1d;    /* vinho (Gryffindor vibe) */
+  --accent: #d4af37;     /* dourado */
+  --text: #f8fafc;       /* branco suave */
+  --muted: #94a3b8;      /* texto secundário */
+}
+
+
+.particle {
+    position: absolute;
+    bottom: 0;
+    width: 3px;
+    height: 3px;
+    background: #d4af37;
+    border-radius: 50%;
+    opacity: 0.6;
+    box-shadow: 0 0 6px #d4af37;
+    animation: floatUp 4s infinite;
+  animation-delay: calc(var(--i) * 0.5s);
+}
